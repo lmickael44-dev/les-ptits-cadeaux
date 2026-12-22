@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#7654d8">
+  <meta name="description" content="Organise les cadeaux et les événements de tes proches.">
+  <title>Les P'tits Cadeaux</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="topline"><span class="eyebrow">TON CARNET DE CADEAUX</span><button class="avatar" aria-label="Profil">C</button></div>
+    <h1>Bonjour Camille <span>✦</span></h1>
+    <p>Les belles attentions commencent ici.</p>
+    <div class="search"><span>⌕</span><input id="search" placeholder="Rechercher un cadeau ou un proche"></div>
+  </header>
+
+  <main>
+    <section class="section-head"><h2>Mes groupes</h2><button class="text-btn" id="newGroupBtn">＋ Créer</button></section>
+    <div class="group-grid" id="groups">
+      <button class="group-tile peach" data-group="Ma famille"><span class="emoji">👨‍👩‍👧‍👦</span><b>Ma famille</b><small>5 membres</small></button>
+      <button class="group-tile mint" data-group="Mes amis"><span class="emoji">🥳</span><b>Mes amis</b><small>8 membres</small></button>
+      <button class="group-tile butter" data-group="Mon couple"><span class="emoji">💛</span><b>Mon couple</b><small>2 membres</small></button>
+      <button class="group-tile lilac" id="newGroupTile"><span class="emoji">＋</span><b>Nouveau groupe</b><small>Créer un cercle</small></button>
+    </div>
+
+    <section class="section-head event-heading"><h2>Prochains événements</h2><button class="text-btn" id="addEventBtn">＋ Ajouter</button></section>
+    <div class="event-list" id="events">
+      <article class="event"><div class="date peach"><small>JAN</small><b>12</b></div><div><b>Anniversaire de maman</b><small>Ma famille</small></div><span class="event-icon">🎂</span></article>
+      <article class="event"><div class="date butter"><small>FÉV</small><b>14</b></div><div><b>Saint-Valentin</b><small>Mon couple</small></div><span class="event-icon">💝</span></article>
+    </div>
+    <section class="section-head event-heading"><h2>À découvrir</h2></section>
+    <div class="tip"><span>🎁</span><div><b>Une idée pour faire plaisir ?</b><p>Ajoute tes envies dans ta liste pour aider tes proches à trouver le cadeau idéal.</p></div></div>
+  </main>
+
+  <nav class="tabs" aria-label="Navigation">
+    <button class="tab active" data-tab="home"><span>⌂</span>Accueil</button>
+    <button class="tab" data-tab="groups"><span>♧</span>Groupes</button>
+    <button class="tab" data-tab="calendar"><span>▦</span>Calendrier</button>
+    <button class="tab" data-tab="profile"><span>◉</span>Profil</button>
+  </nav>
+
+  <dialog id="modal">
+    <form method="dialog" class="modal-card" id="modalForm">
+      <button class="close" value="cancel" aria-label="Fermer">×</button>
+      <h2 id="modalTitle">Créer un groupe</h2>
+      <label id="fieldLabel" for="modalInput">Nom du groupe</label>
+      <input id="modalInput" maxlength="40" placeholder="Ex. : Famille" required>
+      <button class="primary" id="modalSubmit" value="ok">Valider</button>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

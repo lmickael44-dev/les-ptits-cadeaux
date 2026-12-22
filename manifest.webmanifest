@@ -1,0 +1,10 @@
+{
+  "name": "Les P'tits Cadeaux",
+  "short_name": "Cadeaux",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff9f2",
+  "theme_color": "#7654d8",
+  "description": "Organise les cadeaux et les événements de tes proches.",
+  "icons": []
+}
